@@ -1,0 +1,7 @@
+numpy<3
+transformers==5.24.1
+datasets==5.2.0
+accelerate==1.16.0
+einops==0.8.2
+pytest==9.2.0
+tqdm==4.70.1
